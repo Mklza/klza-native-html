@@ -1,0 +1,21 @@
+# Create a local project (native-html)
+
+# Add 3 files to the project:
+ - index.html
+ - about.html
+ - contact.html
+
+# Make the local project a git project
+ - git init
+
+# Create your first commit
+ - git add .
+ - git commit -m "first commit"
+
+# Create a GitHub repo (native-html)
+
+# Link your remote repo to local folder
+ - git remote add origin <repo>
+
+# Push your updates to GitHub
+ - git push -u origin main
